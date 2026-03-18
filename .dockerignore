@@ -1,0 +1,13 @@
+.venv/
+.env
+.git/
+.DS_Store
+__pycache__/
+*.pyc
+.claude/
+app/static/outputs/screenshots/*
+app/static/outputs/analysis/*
+app/static/outputs/generated/*
+!app/static/outputs/screenshots/.gitkeep
+!app/static/outputs/analysis/.gitkeep
+!app/static/outputs/generated/.gitkeep

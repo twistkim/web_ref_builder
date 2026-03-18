@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Env files
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Logs
+*.log
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Output files
+app/static/outputs/screenshots/*
+app/static/outputs/analysis/*
+app/static/outputs/generated/*
+
+# Keep folders
+!app/static/outputs/screenshots/.gitkeep
+!app/static/outputs/analysis/.gitkeep
+!app/static/outputs/generated/.gitkeep

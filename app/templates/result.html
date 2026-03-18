@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="mx-auto max-w-7xl px-6 py-12">
+    <div class="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+        <div>
+            <p class="text-sm font-medium text-slate-500">분석 결과</p>
+            <h1 class="mt-1 text-3xl font-bold tracking-tight text-slate-900">
+                캡처 / 섹션 분석 / 생성 결과
+            </h1>
+            <p class="mt-2 text-sm text-slate-600" data-result-intro>
+                캡처 결과와 이후 분석 결과가 여기에 표시된다.
+            </p>
+        </div>
+
+        <a
+            href="/"
+            class="inline-flex items-center justify-center rounded-2xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
+        >
+            홈으로 돌아가기
+        </a>
+    </div>
+
+    <div class="grid gap-6 xl:grid-cols-[1.2fr_0.8fr]">
+        <div class="min-w-0 space-y-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div class="mb-4 flex items-center justify-between">
+                    <div>
+                        <h2 class="text-lg font-semibold text-slate-900">스크린샷 미리보기</h2>
+                        <p class="mt-1 text-sm text-slate-500">캡처된 전체 페이지 이미지</p>
+                    </div>
+                    <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
+                        Screenshot
+                    </span>
+                </div>
+
+                <div
+                    class="flex min-h-[420px] items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-slate-50"
+                    data-screenshot-placeholder
+                >
+                    <div class="text-center">
+                        <p class="text-sm font-semibold text-slate-700">아직 캡처된 이미지가 없습니다</p>
+                        <p class="mt-2 text-sm text-slate-500">
+                            URL 분석 후 여기에 스크린샷이 표시됩니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div class="mb-4 flex items-center justify-between">
+                    <div>
+                        <h2 class="text-lg font-semibold text-slate-900">생성된 HTML 결과</h2>
+                        <p class="mt-1 text-sm text-slate-500" data-generated-status>
+                            생성 대기 중
+                        </p>
+                    </div>
+                    <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
+                        Generated
+                    </span>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 bg-slate-950 p-5 text-sm text-slate-200">
+            <pre class="overflow-x-auto whitespace-pre-wrap break-words"><code data-generated-code>&lt;!-- 생성된 HTML 결과가 여기에 표시됩니다 --&gt;</code></pre>
+                </div>
+
+                <div class="mt-4" data-generated-link></div>
+
+                <div class="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-3">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <div>
+                            <p class="text-sm font-semibold text-slate-900">생성 결과 미리보기</p>
+                            <p class="mt-1 text-xs text-slate-500">생성된 HTML 파일을 iframe으로 바로 확인</p>
+                        </div>
+                        <span class="rounded-full bg-white px-3 py-1 text-[11px] font-medium text-slate-600 border border-slate-200">
+                            Preview
+                        </span>
+                    </div>
+
+                    <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+                        <iframe
+                            data-generated-preview
+                            title="생성된 HTML 미리보기"
+                            class="block h-[560px] w-full bg-white"
+                            srcdoc="<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'></head><body style='margin:0;font-family:Arial,sans-serif;background:#fff;color:#0f172a;display:flex;align-items:center;justify-content:center;min-height:100vh;'><div style='text-align:center;padding:24px;'><p style='margin:0 0 8px;font-size:16px;font-weight:700;'>미리보기 대기 중</p><p style='margin:0;font-size:13px;color:#64748b;'>HTML 생성 후 이 영역에 결과가 표시됩니다.</p></div></body></html>"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="min-w-0 space-y-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm overflow-hidden">
+                <div class="mb-4 flex items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg font-semibold text-slate-900">섹션 분석 결과</h2>
+                        <p class="mt-1 text-sm text-slate-500" data-analysis-meta>
+                            분석 대기 중
+                        </p>
+                    </div>
+                    <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
+                        Sections
+                    </span>
+                </div>
+
+                <div class="space-y-3" data-section-list>
+                    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                        <p class="text-sm font-semibold text-slate-900">분석 대기 중</p>
+                        <p class="mt-1 text-sm text-slate-600">페이지 진입 후 자동으로 분석이 시작된다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div class="mb-4 flex items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg font-semibold text-slate-900">스타일 분석 결과</h2>
+                        <p class="mt-1 text-sm text-slate-500">
+                            색상, 버튼, 카드, 여백 패턴 요약
+                        </p>
+                    </div>
+                    <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
+                        Style
+                    </span>
+                </div>
+
+                <div data-style-profile>
+                    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                        <p class="text-sm font-semibold text-slate-900">스타일 분석 대기 중</p>
+                        <p class="mt-1 text-sm text-slate-600">분석 완료 후 디자인 정보가 표시된다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h2 class="text-lg font-semibold text-slate-900">다음 액션</h2>
+                <p class="mt-1 text-sm text-slate-500">
+                    체크된 섹션만 골라서 HTML을 생성한다.
+                </p>
+                <div class="mt-4 space-y-3">
+                    <button
+                        type="button"
+                        data-generate-button
+                        disabled
+                        class="w-full rounded-2xl bg-slate-900 px-4 py-3 text-sm font-semibold text-white transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-60"
+                    >
+                        HTML 생성하기
+                    </button>
+                    <a
+                        href="/"
+                        class="block w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
+                    >
+                        분석 다시 하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', path='js/result.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,17 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  word-break: keep-all;
+}
+
+pre,
+code {
+  font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
